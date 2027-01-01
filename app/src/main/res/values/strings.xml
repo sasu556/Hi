@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">الموطأ الذكي</string>
+    <string name="app_subtitle">باحث الفقه المالكي والمراجع المعتمدة</string>
+
+    <!-- Navigation -->
+    <string name="nav_fatwa">الفتوى</string>
+    <string name="nav_library">المكتبة</string>
+    <string name="nav_references">المرجعيات</string>
+    <string name="nav_saved">المحفوظات</string>
+
+    <!-- Fatwa Tab -->
+    <string name="fatwa_welcome_title">سل في فقه الإمام مالك</string>
+    <string name="fatwa_welcome_body">ابحث في أحكام العبادات والمعاملات والأسرة لتحصل على بطاقة فتوى منظمة تبيّن المشهور والراجح والأدلة والمصادر المعتمدة في المذهب.</string>
+    <string name="fatwa_input_placeholder">اكتب سؤالك الفقهي هنا…</string>
+    <string name="fatwa_send">إرسال السؤال</string>
+    <string name="fatwa_mode_concise">موجز</string>
+    <string name="fatwa_mode_detailed">تفصيلي</string>
+    <string name="fatwa_new_session">مسألة جديدة</string>
+    <string name="fatwa_suggested_title">أسئلة شائعة للبدء</string>
+    <string name="fatwa_context_prefix">سياق البحث:</string>
+    <string name="fatwa_clear_context">إزالة السياق</string>
+
+    <!-- Fatwa Card Labels -->
+    <string name="card_ruling_summary">خلاصة الحكم</string>
+    <string name="card_evidence">الأدلة والتأصيل المذهبي</string>
+    <string name="card_details">التفصيل والضوابط</string>
+    <string name="card_khilaf">الخلاف المعتبر داخل المذهب</string>
+    <string name="card_sources">المراجع والمصادر المعتمدة</string>
+    <string name="card_disclaimer">تنبيه فقهي</string>
+    <string name="card_followup_hint">أسئلة متابعة مقترحة</string>
+    <string name="action_bookmark">حفظ</string>
+    <string name="action_bookmarked">محفوظة</string>
+    <string name="action_copy">نسخ</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="copied_snackbar">تم نسخ الفتوى والمراجع</string>
+    <string name="saved_snackbar">حُفظت الفتوى في المفضلة</string>
+    <string name="removed_snackbar">أُزيلت الفتوى من المفضلة</string>
+
+    <!-- Progress / Errors -->
+    <string name="loading_stage_1">جارٍ تحرير محل المسألة…</string>
+    <string name="loading_stage_2">مراجعة المشهور والراجح في المذهب…</string>
+    <string name="loading_stage_3">توثيق المصادر وتنظيم بطاقة الفتوى…</string>
+    <string name="error_generic">تعذّر إتمام البحث الفقهي. يرجى التحقق من الاتصال والمحاولة مجدداً.</string>
+    <string name="error_timeout">استغرق البحث وقتاً أطول من المعتاد. يرجى إعادة المحاولة.</string>
+    <string name="error_empty">لم يصل رد واضح من النموذج. جرّب إعادة صياغة السؤال.</string>
+
+    <!-- Library Tab -->
+    <string name="library_title">مكتبة الكتب المعتمدة</string>
+    <string name="library_subtitle">أمهات المذهب، المختصرات، الشروح، والنوازل</string>
+    <string name="library_search_hint">ابحث عن كتاب أو مؤلف أو باب…</string>
+    <string name="library_chapters_title">الأبواب الفقهية</string>
+    <string name="library_authority_label">منزلته في الفتوى</string>
+    <string name="library_ask_about_chapter">اسأل الذكاء الاصطناعي في هذا الباب</string>
+    <string name="library_ask_about_book">ابحث في مسائل هذا الكتاب</string>
+    <string name="library_key_rulings">أبرز المسائل والأحكام</string>
+    <string name="library_empty_search">لا توجد كتب مطابقة للبحث الحالي.</string>
+
+    <!-- References & Glossary Tab -->
+    <string name="references_title">معجم المصطلحات والمرجعيات</string>
+    <string name="references_subtitle">سلّم الترجيح في الإفتاء المالكي ومصطلحات الكتب</string>
+    <string name="references_ladder_title">سلّم مرجعيات الفتوى المالكية</string>
+    <string name="references_glossary_title">المعجم الفقهي</string>
+    <string name="references_search_hint">ابحث عن مصطلح أو أصل أو رمز…</string>
+    <string name="references_example">مثال تطبيقي</string>
+    <string name="references_source">المرجع</string>
+    <string name="references_ask_more">استزد بالبحث الذكي</string>
+    <string name="references_empty_search">لم يُعثر على مصطلح مطابق.</string>
+
+    <!-- Saved Tab -->
+    <string name="saved_title">المحفوظات والسجل</string>
+    <string name="saved_subtitle">مخزنة محلياً على جهازك بدون تسجيل دخول</string>
+    <string name="saved_filter_all">الكل</string>
+    <string name="saved_filter_favorites">المفضلة</string>
+    <string name="saved_search_hint">ابحث في أسئلتك وأحكامك المحفوظة…</string>
+    <string name="saved_clear_all">مسح السجل</string>
+    <string name="saved_clear_confirm_title">مسح سجل الفتاوى؟</string>
+    <string name="saved_clear_confirm_body">سيتم حذف جميع الفتاوى غير المفضلة، أو يمكنك اختيار مسح الكل نهائياً من الجهاز.</string>
+    <string name="saved_clear_non_fav">مسح غير المفضلة</string>
+    <string name="saved_clear_everything">مسح الكل</string>
+    <string name="saved_cancel">إلغاء</string>
+    <string name="saved_delete">حذف الفتوى</string>
+    <string name="saved_empty_title">لا توجد فتاوى محفوظة بعد</string>
+    <string name="saved_empty_body">اطرح سؤالك الأول في شاشة الفتوى ليُحفظ هنا تلقائياً ويمكنك الرجوع إليه دون إنترنت.</string>
+    <string name="saved_empty_fav_title">المفضلة فارغة حالياً</string>
+    <string name="saved_empty_fav_body">اضغط على أيقونة الحفظ في أي بطاقة فتوى لإضافتها إلى مراجعك المفضلة.</string>
+    <string name="saved_go_to_fatwa">الذهاب إلى الفتوى</string>
+    <string name="saved_offline_badge">متاحة دون إنترنت</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_library_banner">صورة مكتبة هادئة بطراز أندلسي</string>
+    <string name="cd_welcome_art">كتاب مفتوح على طاولة هادئة</string>
+</resources>
